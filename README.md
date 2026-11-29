@@ -1,5 +1,9 @@
 # Sum up 29 November's world news in one image
 
+[![make.fun](https://make.fun/badge/news-image-20261129.svg)](https://make.fun/bounty/news-image-20261129)
+[![rank](https://make.fun/badge/news-image-20261129/gsinggih94/news-image-20261129/rank.svg)](https://make.fun/bounty/news-image-20261129)
+[![reward](https://make.fun/badge/news-image-20261129/gsinggih94/news-image-20261129/reward.svg)](https://make.fun/bounty/news-image-20261129)
+
 Entry for the make.fun bounty
 [news-image-20261129](https://make.fun/bounty/news-image-20261129)
 — *Sum up 29 November's world news in one image* ($100 USDC,
